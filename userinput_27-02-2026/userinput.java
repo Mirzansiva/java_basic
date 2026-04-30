@@ -16,6 +16,3 @@ class userinput{
 	System.out.println("Your marks is "+ marks);
 	}
 }
-
-
-
